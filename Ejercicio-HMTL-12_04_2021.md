@@ -34,11 +34,12 @@
 <li>Item 5</li>
 </ul>
 
-<a href="www.google.es">Busca en google</a>
+<a href="http://www.google.es" Title="Abre el buscador Google.">Busca en google</a><br>
 
-<a href="#footer">Vamos al final.</a>
+<a href="#footer" title="Baja al final de la pagina">Vamos al final.</a><br>
 
-<a href="#footer">Vamos al final.</a>
+<a href="#" title="enlace desactivado">Aqui no hay nada para ti.</a>
+
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
