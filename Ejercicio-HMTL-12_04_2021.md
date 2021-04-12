@@ -1,0 +1,47 @@
+```html
+
+<!doctype html>
+<html>
+<head>
+</head>
+<body>
+<h1>Encabezado 1</h1>
+<h2>Encabezado 2</h2>
+<h3>Encabezado 3</h3>
+<h4>Encabezado 4</h4>
+<h5>Encabezado 5</h5>
+<h6>Encabezado 6</h6>
+</body>
+<ol start="3">Lista ordenada
+<li>Item 1</li>
+<li>Item 2</li>
+<li>Item 3</li>
+<li>Item 4</li>
+<li>Item 5</li>
+</ol>
+
+<ul>Lista Desordenada
+<li>Item 1</li>
+<li>Item 2</li>
+<li>Item 3
+<ul>
+<li>SubItem 1</li>
+<li>SubItem 2</li>
+<li>SubItem 3</li>
+</ul>
+</li>
+<li>Item 4</li>
+<li>Item 5</li>
+</ul>
+
+<a href="www.google.es">Busca en google</a>
+
+<a href="#footer">Vamos al final.</a>
+
+<a href="#footer">Vamos al final.</a>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<footer id="footer">Pie de pagina</footer>
+
+```
